@@ -1,0 +1,19 @@
+Python is a high-level programming language known for its simple and readable syntax.
+
+Python uses indentation to define blocks of code instead of curly braces.
+
+Python supports several built-in data structures including lists, tuples, sets, and dictionaries.
+
+A Python list is an ordered and mutable collection that can contain multiple values.
+
+A Python dictionary stores data as key-value pairs.
+
+Python functions are created using the def keyword.
+
+Python supports object-oriented programming using classes and objects.
+
+Python has a large ecosystem of libraries used for web development, data analysis, automation, artificial intelligence, and machine learning.
+
+Python uses the pip package manager to install external libraries.
+
+Python virtual environments allow developers to isolate project dependencies from other Python projects.

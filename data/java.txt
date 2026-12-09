@@ -1,0 +1,25 @@
+AI Engineering Practice Knowledge Base
+
+Spring Boot Dependency Injection
+Spring Boot uses dependency injection to manage application components. Components such as services, repositories, and controllers can declare their dependencies through constructor injection. Constructor injection makes dependencies explicit and generally makes classes easier to test.
+
+Kafka Event Streaming
+Apache Kafka is a distributed event streaming platform. Producers publish records to topics and consumers subscribe to those topics. Kafka is commonly used for asynchronous communication between services and for processing high-volume event streams.
+
+Kubernetes Application Deployment
+Kubernetes manages containerized applications. A Deployment describes the desired number of application replicas, while Services provide stable network access to workloads. Kubernetes can restart failed containers and scale workloads by changing the number of replicas.
+
+JWT Authentication
+JSON Web Tokens, commonly called JWTs, can be used to carry authentication and authorization claims between systems. A server validates a token before trusting its claims. JWTs are often sent by clients in the Authorization header when calling REST APIs.
+
+Retrieval-Augmented Generation
+Retrieval-Augmented Generation, or RAG, combines information retrieval with language-model generation. Documents are split into useful chunks and converted into embeddings. A user's question is also embedded, and semantic similarity is used to retrieve relevant chunks. The retrieved text is added to the prompt as context before the language model generates an answer.
+
+Embeddings and Semantic Similarity
+An embedding is a numerical vector representation of content such as text. Texts with related meanings often have vectors that are closer in embedding space. Cosine similarity is one method for comparing vectors and ranking documents according to semantic relevance.
+
+RAG Retrieval Controls
+A RAG system can retrieve the top K results rather than relying on only one document. A similarity threshold can filter weak matches before context is sent to the language model. The appropriate threshold depends on the embedding model, corpus, query distribution, and evaluation results; it should be tuned rather than treated as a universal constant.
+
+OpenAI Application Pattern
+A Python application can use an OpenAI client to create embeddings and call a generative model. An embedding model is used for retrieval, while a generative model produces the natural-language response. These models perform different jobs in a RAG pipeline.
