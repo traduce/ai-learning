@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python virtual environment and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Generated vector database (rebuilt by rag.py)
+chroma_db/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
