@@ -84,6 +84,11 @@ print("\nAnswer:")
 print("="*60)
 print(answer)
 
+print(f"Tokens used: prompt={response.usage.prompt_tokens},"
+       f" answer=: {response.usage.completion_tokens},"
+     f" total: {response.usage.total_tokens}")
+
+
 print("\nSource of the answer:")
 print("="*60)
 
