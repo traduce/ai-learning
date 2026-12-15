@@ -40,8 +40,8 @@ history = [
 first = ask("Turn 1", history)
 history+= [
     {"role": "assistant", "content": first},
-    {"role": "user", "content": question}
-    ]
+    {"role": "user", "content": "How is it different from a tuple?"}
+]
 ask("Turn 2 with history", history)
 ask("Turn 2 without history", [    
     {"role": "user", "content": "How is it different from a tuple?"}
