@@ -29,6 +29,10 @@ question ──► embed ──► similarity search ┘──► top-k chunks �
 ```
 data/
   java.txt, python.txt          Source documents
+foundation/
+  token_counter.py              Token counting with tiktoken: words vs. tokens vs. characters
+  prompt_roles.py               System vs. user roles, chat memory, few-shot, prompt injection test
+  structured_output.py          Plain JSON vs. JSON mode vs. strict JSON schema, Pydantic validation
 rag-evaluation/
   rag.py                        Builds the knowledge base (load, chunk, embed, store)
   full_rag.py                   Ask questions and get grounded answers with sources
@@ -69,26 +73,44 @@ python rag-evaluation/full_rag.py    # ask a question
 python rag-evaluation/evaluate.py    # score retrieval
 ```
 
+Foundation experiments (run any of them the same way):
+
+```bash
+python foundation/token_counter.py
+python foundation/prompt_roles.py
+python foundation/structured_output.py
+```
+
 ## Roadmap progress
+
+**Phase 1: Foundations** (complete)
+
+| Topic | Status |
+|---|---|
+| Tokens and context windows | ✅ |
+| Embedding vectors | ✅ |
+| Cosine similarity / distance | ✅ |
+| Prompt roles (system / user) | ✅ |
+| Structured JSON output | ✅ |
+
+**Phase 2: Production-oriented RAG** (in progress)
 
 | Topic | Status |
 |---|---|
 | Basic from-scratch RAG | ✅ |
-| Cosine similarity / distance | ✅ |
-| Relevant vs. unrelated query testing | ✅ |
 | Threshold selection and filtering | ✅ |
 | No-context handling ("I don't know") | ✅ |
 | Metadata filtering | ✅ |
 | Multi-document retrieval | ✅ |
+| Relevant vs. unrelated query testing | ⬜ |
 | RAG evaluation with a 25–30 question set | 🔄 In progress |
 | Citations | ⬜ |
 | BM25 keyword retrieval | ⬜ |
 | Hybrid retrieval | ⬜ |
 | Reranking | ⬜ |
 | Monitoring, latency and cost | ⬜ |
-| LangChain / LlamaIndex + API | ⬜ |
-| Agents and tool calling | ⬜ |
-| Production deployment | ⬜ |
+
+**Later phases:** LangChain / LlamaIndex + API, agents and tool calling, production deployment.
 
 ## Results
 
@@ -103,4 +125,4 @@ Retrieval comparison on the evaluation set (filled in as each method is added):
 
 ## Tech
 
-Python · OpenAI API (embeddings and chat) · ChromaDB · python-dotenv
+Python · OpenAI API (embeddings, chat, structured outputs) · ChromaDB · tiktoken · Pydantic · python-dotenv
