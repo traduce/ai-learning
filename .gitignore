@@ -14,3 +14,6 @@ chroma_db/
 .vscode/
 .idea/
 .DS_Store
+
+# Evaluation outputs (created by evaluate.py on every run)
+results/

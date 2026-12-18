@@ -93,7 +93,7 @@ def main():
                 if c["number"] in cited:
                     print(f" [{c['number']}] {c['source']},  chunk {c['chunk_id']}")
             if invalid:
-                print("WARNING: cities passages that don't exist:", invalid)
+                print("WARNING: cites passages that don't exist:", invalid)
 
 
 if __name__ == "__main__":
