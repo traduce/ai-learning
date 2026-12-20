@@ -8,6 +8,8 @@ about a small set of documents (Java and Python notes), cites its sources, and s
 This repository tracks my progress through an AI engineering roadmap, from basic
 retrieval to evaluation, hybrid search, agents and deployment.
 
+**Video walkthroughs:** [AI Whiteboard Academy on YouTube](https://www.youtube.com/@AIWhiteboardAcademy), where each topic in this repo is explained step by step. Start with [Episode 1: How to Become an AI Engineer](https://youtu.be/2_BV0mLJ_bw).
+
 ## How it works
 
 ```
