@@ -1,5 +1,0 @@
-openai
-chromadb
-python-dotenv
-tiktoken
-pydantic
