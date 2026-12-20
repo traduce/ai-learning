@@ -1,0 +1,4 @@
+# Packages used across episodes. New ones are added as episodes need them.
+openai
+python-dotenv
+tiktoken
