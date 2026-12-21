@@ -14,7 +14,7 @@ Each episode has its own folder here, with the exact code shown in the video.
 | # | Episode | Code | Video |
 |---|---------|------|-------|
 | 1 | How to become an AI Engineer: prerequisites and roadmap | [ep01-roadmap](episodes/ep01-roadmap) | [Watch](https://youtu.be/2_BV0mLJ_bw) |
-| 2 | Tokens: how a model reads your text | [ep02-tokens](episodes/ep02-tokens) | Coming soon |
+| 2 | Tokens: how a model reads your text | [ep02-tokens](episodes/ep02-tokens) | Part 1: coming soon · [Part 2: Counting tokens in Python](https://youtu.be/l6i1ZY6rbEo) |
 | 3 | Embeddings: turning text into numbers | Coming soon | |
 
 New episodes are added as they are published. The full plan has 6 phases:
