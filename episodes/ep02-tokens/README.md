@@ -1,6 +1,8 @@
 # Episode 2: Tokens, how a model reads your text
 
-**Video:** coming soon
+**Videos:**
+- Part 1, Tokens explained: coming soon
+- Part 2, Counting tokens in Python: https://youtu.be/l6i1ZY6rbEo (this folder's code)
 
 Language models don't read words. They read **tokens**: small pieces of text.
 This folder has the code from the "Counting tokens in Python" part of the video.
